@@ -4,7 +4,7 @@
  o codigo do index.html principal do site chegou a 700 linhas 0-0
 
 ### Update completo de natal >:3c
- um update *(ahem, de ultima hora)* tematizado para o natal, e que vai permanecer ate o dia 6 de janeiro (mas vai ser acessivel posteriormente no waybackmachine)
+ um update *(ahem, de ultima hora)* tematizado para o natal, e que vai permanecer ate o dia 6 de janeiro (mas vai ser acessivel posteriormente no waybackmachine) [REMOVIDO]
 
 ### Formato do changelog decidido
  o changelog agora mostrara as alteracoes de todos os meses, ao inves de ser limpo a cada update.

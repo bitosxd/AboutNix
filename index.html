@@ -14,7 +14,7 @@
         <script src="./js/clippy.js"></script>
     </head>
     <!-- Christmas -->
-    <style>
+    <!-- <style>
         .neve-container {
             position: fixed;
             inset: 0;
@@ -34,7 +34,7 @@
             transform: translateY(110vh) translateX(40px);
             }
         }
-    </style>
+    </style> -->
     <style>
         .window {
             margin-bottom: 45px;
@@ -256,7 +256,7 @@
     </style>
     <body>
         <audio autoplay loop id="background-music">
-            <source src="./assets/1514566_Creo---Marine-Snow.mp3" type="audio/mp3">
+            <source src="./assets/888042_The-Angel-A-Story-in-15-Pa.mp3" type="audio/mp3">
         </audio>
         <audio loop id="background-EG">
             <source src="./assets/EasterEGGsong.mp3" type="audio/mp3">
@@ -346,7 +346,7 @@
                                 </div>
                             </div>
                             <div class="window-body has-space black-link">
-                                <img id="nixcat-img" width="408" height="408" alt="Nix" style="cursor: pointer;" src="./assets/imagechristmas.png">
+                                <img id="nixcat-img" width="408" height="408" alt="Nix" style="cursor: pointer;" src="./assets/image.png">
                             </div>
                         </div>
                     </div>
@@ -365,9 +365,9 @@
                     </div>
                     <div class="window-body has-space black-link">
                         <div style="display: flex; flex-direction: row; margin-left: 4px; margin-top: 4px;">
-                            <img width="50" id="player-currentplaying-image" src="./assets/marinesnow.webp">
+                            <img width="50" id="player-currentplaying-image" src="./assets/TheAngel.jpg">
                             <h3 style="margin-left: 15px;" id="player-currentplaying-text">
-                                Marine Snow
+                                The Angel
                             </h3>
                         </div>
                         <div style="margin-top: 10px; margin-bottom: 5px;">
@@ -572,7 +572,7 @@
                             <div class="text" id="about-txt"></div>
                         </ul>
                         <h5 style="margin-left: 20px;">
-                            Musica que toca no Website: The Angel (A Story in 15 Parts) de "Cacola" (Marine Snow do Creo no natal)
+                            Musica que toca no Website: The Angel (A Story in 15 Parts) de "Cacola"
                             <br>
                             Arte do icone do site: <a href="https://www.youtube.com/@tomjrXXDD">tomjrXXDD</a>
                         </h5>
@@ -588,7 +588,7 @@
         </div>
         <div class="clippy-widget" id="clippy" style="--w7-w-bg: #ffffff40;"> <!-- "clippy" na verdade o surface cat -->
             <div class="clippy-balloon is-top is-left hidden" id="clippy-balloon" role="tooltip">
-                <p id="clippy-text">Meow meow eu ganhei um gorro x3</p>
+                <p id="clippy-text">Meow F meu gorro :<</p>
             </div>
             <img src="./assets/clippy.png" alt="Clippy cat edition" onclick="clippy();" title="Haiii -w-">
         </div>
@@ -638,14 +638,14 @@
                 if (audio.paused) {
                     if (times < 20) {
                         audio.play(); 
-                        document.getElementById("player-currentplaying-text").textContent = "Marine Snow";
+                        document.getElementById("player-currentplaying-text").textContent = "The Angel";
                     }
                     if (times >= 20) {
                         EGaudio.play(); audio.pause(); 
                         document.getElementById("player-currentplaying-text").textContent = "Never Gonna Give You Up";}
                     btnPlay.textContent = "| | Pause";
                 } else {
-                    if (times < 20) {audio.pause(); document.getElementById("player-currentplaying-text").textContent = "Marine Snow";}
+                    if (times < 20) {audio.pause(); document.getElementById("player-currentplaying-text").textContent = "The Angel";}
                     if (times >= 20) {EGaudio.pause(); document.getElementById("player-currentplaying-text").textContent = "Never Gonna Give You Up";}
                     btnPlay.textContent = "▶ Play";
                 }
@@ -655,8 +655,8 @@
                 EGaudio.pause();
                 times = 0;
                 audio.play();
-                document.getElementById("player-currentplaying-text").textContent = "Marine Snow";
-                document.getElementById("player-currentplaying-image").src = "./assets/marinesnow.webp";
+                document.getElementById("player-currentplaying-text").textContent = "The Angel";
+                document.getElementById("player-currentplaying-image").src = "./assets/TheAngel.jpg";
                 btnPlay.textContent = "| | Pause";
             }
             function nextsong() {
@@ -696,7 +696,7 @@
             // Funcao do Clippy movida para um arquivo.js global proprio
         </script> 
         <!-- Christmas -->
-        <script>
+        <!-- <script>
             const container = document.getElementById("neve");
             for (let i = 0; i < 40; i++) {
                 const floco = document.createElement("span");
@@ -709,6 +709,6 @@
                 floco.style.animationDelay = (-Math.random() * 10) + "s";
                 container.appendChild(floco);
             }
-        </script>
+        </script> -->
     </body>
 </html>
